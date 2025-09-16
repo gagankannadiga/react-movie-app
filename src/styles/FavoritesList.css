@@ -1,0 +1,32 @@
+.favorites-list {
+  width: 100%;
+}
+
+.favorites-list h2 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.no-favorites {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  padding: 3rem;
+  background: linear-gradient(145deg, #16213e, #0f3460);
+  border-radius: 15px;
+  border: 1px solid rgba(102, 126, 234, 0.1);
+}
+
+.favorite-item {
+  position: relative;
+}
+
+.favorite-item .movie-card {
+  border: 2px solid #e74c3c;
+}
+
+.favorite-item .movie-card:hover {
+  border-color: #c0392b;
+}
